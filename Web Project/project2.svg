@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240">
+  <rect width="100%" height="100%" fill="#f6f9fb"/>
+  <rect x="20" y="20" width="360" height="160" rx="12" fill="#4facfe" opacity="0.12"/>
+  <text x="200" y="110" font-size="22" text-anchor="middle" fill="#0b2f44" font-family="Inter, Arial">Portfolio Website</text>
+</svg>
